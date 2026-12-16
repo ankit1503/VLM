@@ -1,0 +1,5 @@
+# Install PyTorch separately from https://pytorch.org/get-started/locally/
+transformers
+accelerate
+pillow
+safetensors
