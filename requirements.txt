@@ -1,0 +1,9 @@
+﻿# Core packages for the first VLM lessons.
+# Install a CUDA-enabled PyTorch build separately from https://pytorch.org/get-started/locally/
+transformers
+accelerate
+Pillow
+numpy
+safetensors
+huggingface_hub
+sentencepiece
